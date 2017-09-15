@@ -1,7 +1,7 @@
 If you want to change template color scheme, you just need to do 4 simple steps:
 
 1. Change color scheme in javascript (`src/app/theme/theme.constants.js`):
-
+>
 ```javascript
 // main color scheme
   var colorScheme = {
@@ -21,12 +21,12 @@ If you want to change template color scheme, you just need to do 4 simple steps:
     white: '#ffffff',
   };
 ```
+  * css colors and javascript colors in colorScheme object should be the same
+  * background color palette is used for the pie traffic chart and calendar on the dashboard page.
 
-* css colors and javascript colors in colorScheme object should be the same
-* background color palette is used for the pie traffic chart and calendar on the dashboard page
 
 2. Change colors in css (`src/sass/theme/conf/_colorScheme.scss`):
-
+>
 ```scss
 $primary: #209e91 !default;
 $info: #2dacd1 !default;
@@ -41,4 +41,9 @@ $danger: #e85656 !default;
 
 Below is an example of template with another color scheme:
 
-![Color Change](https://camo.githubusercontent.com/afa11a18adebdcae2cfc2fd24385c51d8c78f4e7/687474703a2f2f692e696d6775722e636f6d2f69584a665838562e6a7067)
+image::http://i.imgur.com/iXJfX8V.jpg[Change Color]
+
+Dash Board Links:
+
+* http://akveo.com/ng2-admin/#/pages/editors/ckeditor
+* http://akveo.com/blur-admin/#/profile
